@@ -1,6 +1,6 @@
 # Face Recognition and Instagram User Identification (FRI-UI)
 
-**Author**: Sharad Sisodia
+**Authors**: Sanchit Singh & Sharad Sisodia 
 
 ## About Project
 
